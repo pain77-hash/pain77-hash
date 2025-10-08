@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Please navigate to my main account - https://github.com/aditya9277/
+
 <!--
 **pain77-hash/pain77-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
